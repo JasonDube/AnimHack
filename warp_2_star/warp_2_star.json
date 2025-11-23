@@ -1,0 +1,265 @@
+{
+  "animation_name": "warp_2_star",
+  "frame_count": 37,
+  "frames": [
+    {
+      "filename": "warp_2_star0.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star1.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star2.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star3.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star4.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star5.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star6.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star7.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star8.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star9.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star10.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star11.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star12.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star13.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star14.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star15.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star16.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star17.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star18.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star19.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star20.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star21.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star22.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star23.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star24.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star25.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star26.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star27.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star28.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star29.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star30.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star31.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star32.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star33.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star34.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star35.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "warp_2_star36.png",
+      "width": 464.00000000000006,
+      "height": 464.00000000000006,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    }
+  ]
+}

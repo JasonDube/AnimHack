@@ -1,0 +1,55 @@
+{
+  "animation_name": "lexi_nav_terminal_2",
+  "frame_count": 7,
+  "frames": [
+    {
+      "filename": "lexi_nav_terminal_20.png",
+      "width": 232.99548264462834,
+      "height": 306.672160330579,
+      "rel_x": 57.6532825082636,
+      "rel_y": 141.4897768834709
+    },
+    {
+      "filename": "lexi_nav_terminal_21.png",
+      "width": 192.91585274229914,
+      "height": 300.46844477836265,
+      "rel_x": 198.76676169901498,
+      "rel_y": 149.8926107672124
+    },
+    {
+      "filename": "lexi_nav_terminal_22.png",
+      "width": 176.51444926141417,
+      "height": 264.0515529863214,
+      "rel_x": 206.0456754463487,
+      "rel_y": 173.3152146757858
+    },
+    {
+      "filename": "lexi_nav_terminal_23.png",
+      "width": 198.16800000000006,
+      "height": 252.67395048152463,
+      "rel_x": 191.07613455365038,
+      "rel_y": 186.79875350044387
+    },
+    {
+      "filename": "lexi_nav_terminal_24.png",
+      "width": 189.15986544634933,
+      "height": 240.96878901714373,
+      "rel_x": 194.85739020558685,
+      "rel_y": 195.93107642920563
+    },
+    {
+      "filename": "lexi_nav_terminal_25.png",
+      "width": 173.86496823987437,
+      "height": 231.50747899733636,
+      "rel_x": 206.0326480431661,
+      "rel_y": 206.3084488764428
+    },
+    {
+      "filename": "lexi_nav_terminal_26.png",
+      "width": 156.25920360631102,
+      "height": 225.0105184072126,
+      "rel_x": 225.0,
+      "rel_y": 213.9894815927874
+    }
+  ]
+}

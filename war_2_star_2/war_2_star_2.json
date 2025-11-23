@@ -1,0 +1,265 @@
+{
+  "animation_name": "war_2_star_2",
+  "frame_count": 37,
+  "frames": [
+    {
+      "filename": "war_2_star_20.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_21.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_22.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_23.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_24.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_25.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_26.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_27.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_28.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_29.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_210.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_211.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_212.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_213.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_214.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_215.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_216.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_217.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_218.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_219.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_220.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_221.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_222.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_223.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_224.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_225.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_226.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_227.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_228.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_229.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_230.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_231.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_232.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_233.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_234.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_235.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "war_2_star_236.png",
+      "width": 581.0,
+      "height": 545.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    }
+  ]
+}

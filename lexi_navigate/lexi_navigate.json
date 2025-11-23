@@ -1,0 +1,118 @@
+{
+  "animation_name": "lexi_navigate",
+  "frame_count": 16,
+  "frames": [
+    {
+      "filename": "lexi_navigate0.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate1.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate2.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate3.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate4.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate5.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate6.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate7.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate8.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate9.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate10.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate11.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate12.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate13.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate14.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lexi_navigate15.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    }
+  ]
+}

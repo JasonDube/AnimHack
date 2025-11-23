@@ -1,0 +1,48 @@
+{
+  "animation_name": "lexi_friendly_talk",
+  "frame_count": 6,
+  "frames": [
+    {
+      "filename": "lexi_friendly_talk0.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    },
+    {
+      "filename": "lexi_friendly_talk1.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    },
+    {
+      "filename": "lexi_friendly_talk2.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    },
+    {
+      "filename": "lexi_friendly_talk3.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    },
+    {
+      "filename": "lexi_friendly_talk4.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    },
+    {
+      "filename": "lexi_friendly_talk5.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 92.0,
+      "rel_y": 218.0
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "animation_name": "lex_turn_and_navigate",
+  "frame_count": 28,
+  "frames": [
+    {
+      "filename": "lex_turn_and_navigate0.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate1.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate2.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate3.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate4.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate5.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate6.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate7.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate8.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate9.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate10.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate11.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate12.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate13.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate14.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate15.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate16.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate17.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate18.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate19.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate20.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate21.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate22.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate23.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate24.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate25.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate26.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    },
+    {
+      "filename": "lex_turn_and_navigate27.png",
+      "width": 250.0,
+      "height": 250.0,
+      "rel_x": 120.0,
+      "rel_y": 176.0
+    }
+  ]
+}

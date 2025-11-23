@@ -1,0 +1,62 @@
+{
+  "animation_name": "lexi_turn_test",
+  "frame_count": 8,
+  "frames": [
+    {
+      "filename": "lexi_turn_test0.png",
+      "width": 188.0,
+      "height": 258.0,
+      "rel_x": 132.0,
+      "rel_y": 161.0
+    },
+    {
+      "filename": "lexi_turn_test1.png",
+      "width": 188.0,
+      "height": 258.0,
+      "rel_x": 132.0,
+      "rel_y": 161.0
+    },
+    {
+      "filename": "lexi_turn_test2.png",
+      "width": 188.0,
+      "height": 258.0,
+      "rel_x": 132.0,
+      "rel_y": 161.0
+    },
+    {
+      "filename": "lexi_turn_test3.png",
+      "width": 188.0,
+      "height": 258.0,
+      "rel_x": 132.0,
+      "rel_y": 161.0
+    },
+    {
+      "filename": "lexi_turn_test4.png",
+      "width": 129.7344093249262,
+      "height": 255.7702081022225,
+      "rel_x": 196.93047123646113,
+      "rel_y": 162.13191759723983
+    },
+    {
+      "filename": "lexi_turn_test5.png",
+      "width": 129.7344093249262,
+      "height": 255.7702081022225,
+      "rel_x": 196.93047123646113,
+      "rel_y": 162.13191759723983
+    },
+    {
+      "filename": "lexi_turn_test6.png",
+      "width": 129.7344093249262,
+      "height": 255.7702081022225,
+      "rel_x": 196.93047123646113,
+      "rel_y": 162.13191759723983
+    },
+    {
+      "filename": "lexi_turn_test7.png",
+      "width": 129.7344093249262,
+      "height": 255.7702081022225,
+      "rel_x": 196.93047123646113,
+      "rel_y": 162.13191759723983
+    }
+  ]
+}

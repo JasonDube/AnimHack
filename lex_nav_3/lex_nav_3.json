@@ -1,0 +1,202 @@
+{
+  "animation_name": "lex_nav_3",
+  "frame_count": 28,
+  "frames": [
+    {
+      "filename": "lex_nav_30.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_31.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_32.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_33.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_34.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_35.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_36.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_37.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_38.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_39.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_310.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_311.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_312.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_313.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_314.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_315.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_316.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_317.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_318.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_319.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_320.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_321.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_322.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_323.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_324.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_325.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_326.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    },
+    {
+      "filename": "lex_nav_327.png",
+      "width": 560.0,
+      "height": 560.0,
+      "rel_x": 0.0,
+      "rel_y": 0.0
+    }
+  ]
+}

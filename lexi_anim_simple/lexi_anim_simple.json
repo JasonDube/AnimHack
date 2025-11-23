@@ -1,0 +1,27 @@
+{
+  "animation_name": "lexi_anim_simple",
+  "frame_count": 3,
+  "frames": [
+    {
+      "filename": "lexi_anim_simple0.png",
+      "width": 186.90106386175853,
+      "height": 238.07391389458311,
+      "rel_x": 193.5157997027993,
+      "rel_y": 201.25792891110882
+    },
+    {
+      "filename": "lexi_anim_simple1.png",
+      "width": 184.02275996984335,
+      "height": 236.3355925141731,
+      "rel_x": 197.18466253586928,
+      "rel_y": 203.18484666347896
+    },
+    {
+      "filename": "lexi_anim_simple2.png",
+      "width": 156.25920360631102,
+      "height": 225.0105184072126,
+      "rel_x": 225.0,
+      "rel_y": 213.9894815927874
+    }
+  ]
+}
